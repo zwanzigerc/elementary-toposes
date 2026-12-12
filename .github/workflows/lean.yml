@@ -30,3 +30,5 @@ jobs:
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Build, audit axioms and replay proofs
         run: scripts/check.sh --cache
+      - name: Check imported module credits against the pinned sources
+        run: python3 scripts/credits.py --check

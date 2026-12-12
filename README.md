@@ -2,7 +2,9 @@
 
 An elementary topos has finite limits, is cartesian closed and has a subobject classifier. Starting from these hypotheses, this library proves that every slice is cartesian closed, every existing colimit is universal, and pushouts along monomorphisms are van Kampen squares. It also constructs the closed complement of the open subtopos determined by any subterminal object.
 
-**Bhavik Mehta’s [Lean 3 formalization of elementary topos theory](https://github.com/b-mehta/topos/tree/c9032b11789e36038bc841a1e2b486972421b983)** was a major influence on this work. The power-object development includes adaptations of his Apache-licensed proofs. The Lean 4 code was generated with AI assistance. See the [acknowledgments](ACKNOWLEDGMENTS.md) and [source and license notices](THIRD_PARTY_NOTICES.md).
+**Bhavik Mehta’s [Lean 3 formalization of elementary topos theory](https://github.com/b-mehta/topos/tree/c9032b11789e36038bc841a1e2b486972421b983)** was a major influence on this work. The power-object development includes adaptations of his Apache-licensed proofs. The Lean 4 code was generated with AI assistance.
+
+We thank the **Lean and mathlib contributors** whose code the proofs and checks use. The [import credits](credits/README.md) name authors by module and link to each source. See also the [acknowledgments](ACKNOWLEDGMENTS.md) and [adaptations and license notices](THIRD_PARTY_NOTICES.md).
 
 ## Using the library
 
